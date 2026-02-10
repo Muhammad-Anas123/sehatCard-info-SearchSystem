@@ -1,0 +1,30 @@
+/*
+	 CSS-Tricks Example
+	 by Chris Coyier
+	 http://css-tricks.com
+*/
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font: 14px/1.4 Georgia, serif;
+}
+textarea:hover, textarea:focus, #items td.total-value textarea:hover, #items td.total-value textarea:focus, .delete:hover {}
+.delete-wpr {
+  position: relative;
+}
+.delete {
+      display: block;
+    color: #fff;
+    text-decoration: none;
+    position: absolute;
+    background: #aa0000;
+    font-weight: bold;
+    padding: 0px 3px;
+    border: 1px solid;
+    top: 5px;
+    left: -25px;
+    font-family: Verdana;
+    font-size: 12px;
+}
